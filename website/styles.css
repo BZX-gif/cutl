@@ -1,0 +1,80 @@
+/* CUTLY website — matches the desktop app's dark charcoal + cyan theme.
+   No external fonts/assets: works fully offline and deploys as plain static files. */
+:root {
+  --bg: #121417;
+  --panel: #1b1e24;
+  --panel-2: #22262f;
+  --border: #2e333f;
+  --text: #f2f4f8;
+  --dim: #9aa3b2;
+  --accent: #22d3ee;
+  --accent-dark: #0e7490;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+.wrap { max-width: 1020px; margin: 0 auto; padding: 0 24px; }
+a { color: var(--accent); }
+strong { color: #fff; }
+code { background: #14171c; border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; font-size: .92em; }
+
+/* Header */
+.site-header { border-bottom: 1px solid var(--border); background: #171a1f; position: sticky; top: 0; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+.brand { color: var(--text); font-weight: 800; letter-spacing: 2px; font-size: 20px; text-decoration: none; }
+.nav { display: flex; gap: 22px; }
+.nav a { color: var(--dim); text-decoration: none; font-weight: 600; }
+.nav a:hover { color: var(--text); }
+
+/* Hero */
+.hero { padding-top: 72px; padding-bottom: 48px; }
+.eyebrow { color: var(--accent); font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; font-size: 13px; margin: 0 0 12px; }
+.hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.15; margin: 0 0 18px; }
+.lead { color: var(--dim); font-size: 18px; max-width: 760px; margin: 0 0 26px; }
+.cta-row { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
+.btn {
+  display: inline-block; padding: 12px 22px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--panel-2); color: var(--text); text-decoration: none; font-weight: 700;
+}
+.btn:hover { border-color: var(--accent-dark); }
+.btn-primary { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+.btn-primary:hover { background: #0891b2; }
+.fineprint { color: var(--dim); font-size: 14px; }
+
+/* Sections & cards */
+.section { padding-top: 40px; padding-bottom: 40px; }
+.section h2 { font-size: 28px; margin: 0 0 22px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+  padding: 22px;
+}
+.card h3 { margin: 0 0 10px; font-size: 17px; }
+.card p { margin: 0; color: var(--dim); }
+.steps { color: var(--dim); font-size: 16px; padding-left: 22px; }
+.steps li { margin-bottom: 10px; }
+.steps strong { color: var(--text); }
+.download-card { max-width: 760px; }
+.download-card p { margin-bottom: 14px; }
+.terminal {
+  background: #14171c; border: 1px solid var(--border); border-radius: 10px;
+  padding: 16px 18px; overflow-x: auto; margin: 18px 0 0;
+}
+.terminal code { background: none; border: none; padding: 0; color: var(--text); }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--border); background: #171a1f; margin-top: 40px; }
+.footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 20px; padding-bottom: 20px; color: var(--dim); font-size: 14px; }
+.footer-inner a { color: var(--dim); }
+.footer-inner a:hover { color: var(--text); }
+
+@media (max-width: 640px) {
+  .nav { gap: 14px; font-size: 14px; }
+  .hero { padding-top: 48px; }
+}

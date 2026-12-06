@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CUTLY — Local-first automatic video editor</title>
+<meta name="description" content="Free, offline automatic video editor. Import a video, pick a style, auto-edit locally with FFmpeg, export MP4. No account, no API key, no watermark, no uploads.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">CUTLY</a>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#download">Download</a>
+      <a href="https://github.com/BZX-gif/cutl" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow">Free · Offline · Local-first</p>
+    <h1>Automatic video editing,<br>entirely on your computer.</h1>
+    <p class="lead">
+      Import a raw video, choose an editing style, press <strong>Auto-Edit</strong> —
+      CUTLY analyses scenes and audio locally, suggests the best clips, and exports a
+      finished MP4. No account, no API key, no subscription, no watermark, and your
+      footage is never uploaded anywhere.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/BZX-gif/cutl/releases">Download for Windows</a>
+      <a class="btn" href="https://github.com/BZX-gif/cutl" target="_blank" rel="noopener">View source on GitHub</a>
+    </div>
+    <p class="fineprint">Windows builds are published as GitHub Release assets. macOS/Linux users can run from source — see the README on GitHub.</p>
+  </section>
+
+  <section id="features" class="wrap section">
+    <h2>Why CUTLY</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>100% local</h3>
+        <p>All analysis and rendering runs on your own CPU/GPU via FFmpeg. No cloud processing, no telemetry, no uploads — your videos stay on your disk.</p>
+      </article>
+      <article class="card">
+        <h3>Adaptive hardware profiles</h3>
+        <p>CUTLY detects your CPU, RAM, GPU and disk, then picks a safe profile — from 4&nbsp;GB ultra-low-end (sequential, proxy previews, 720p) to 32&nbsp;GB+ workstations with tested GPU encoding.</p>
+      </article>
+      <article class="card">
+        <h3>Honest auto-editing</h3>
+        <p>Scene-change and audio-activity scoring with a reason shown for every clip. CUTLY never pretends to recognise game events it can't actually see — you review and adjust everything before export.</p>
+      </article>
+      <article class="card">
+        <h3>Six editing styles</h3>
+        <p>Gaming Highlights, Cinematic Montage, Clean Gameplay, Short-Form Vertical (9:16), Full-Length YouTube, and Custom — plus music, titles, transitions and editable captions.</p>
+      </article>
+      <article class="card">
+        <h3>Real exports, verified</h3>
+        <p>MP4/H.264 + AAC with faststart. CUTLY re-probes the finished file before reporting success, supports cancellation, and never overwrites your original footage.</p>
+      </article>
+      <article class="card">
+        <h3>GUI + CLI</h3>
+        <p>A polished dark desktop app for everyday use, and a full command-line engine (<code>auto-edit</code>, <code>inspect</code>, <code>render</code>…) for scripts and automation.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="how" class="wrap section">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Import</strong> a video — CUTLY reads its metadata and shows a preview.</li>
+      <li><strong>Choose a style</strong> — highlights, cinematic, clean gameplay, vertical short, full-length, or custom.</li>
+      <li><strong>Auto-Edit</strong> — local scene + audio analysis scores candidate clips.</li>
+      <li><strong>Review</strong> — trim, remove, restore, reorder clips; add music, titles and captions.</li>
+      <li><strong>Export</strong> a verified MP4 ready to play anywhere.</li>
+    </ol>
+  </section>
+
+  <section id="download" class="wrap section">
+    <h2>Download</h2>
+    <div class="card download-card">
+      <h3>CUTLY for Windows</h3>
+      <p>Download the latest Windows build from GitHub Releases:</p>
+      <p><a class="btn btn-primary" href="https://github.com/BZX-gif/cutl/releases">Open GitHub Releases</a></p>
+      <p class="fineprint">Requires <a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener">FFmpeg</a> (CUTLY will tell you if it's missing). Prefer to build it yourself, or use macOS/Linux? Clone the repo and run <code>./run.sh</code> (or <code>run.bat</code> on Windows) — see the <a href="https://github.com/BZX-gif/cutl#install--launch" target="_blank" rel="noopener">install guide</a>.</p>
+      <pre class="terminal"><code>python -m cutly auto-edit gameplay.mp4 \
+    --style gaming_highlights -o highlights.mp4</code></pre>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>CUTLY — local-first automatic video editing.</span>
+    <span>
+      <a href="https://github.com/BZX-gif/cutl/releases">Releases</a> ·
+      <a href="https://github.com/BZX-gif/cutl" target="_blank" rel="noopener">Source</a> ·
+      <a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener">FFmpeg</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>

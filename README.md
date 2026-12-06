@@ -231,6 +231,22 @@ escaped for FFmpeg's filter parser, bounded memory (streaming/disk-based),
 one render job at a time, cancellation everywhere, and success only after
 the output file is re-probed.
 
+## Deployment: desktop app vs website
+
+CUTLY ships as two separate products — don't deploy the desktop app to Vercel:
+
+- **CUTLY Desktop** (this repo's `cutly/` package) is a PySide6 GUI + FFmpeg
+  application. It runs on the user's own machine and is distributed as a
+  Windows executable through **GitHub Releases** (see *Packaging* above).
+  Vercel cannot host it: there is no HTTP server, and Vercel's
+  `PYTHON_ENTRYPOINT_NOT_FOUND` simply means it mistook this Python desktop
+  project for a Python web app.
+- **CUTLY Website** (`website/`) is a plain static HTML/CSS site with download
+  links to GitHub Releases. Deploy it on Vercel with Framework = **None/Other**
+  — either keep the Root Directory at the repo root (the root `vercel.json`
+  serves `website/` statically) or set Root Directory to `website`. See
+  [`website/README.md`](website/README.md).
+
 ## Troubleshooting
 
 See [TROUBLESHOOTING.md](TROUBLESHOOTING.md). Quick check first:
