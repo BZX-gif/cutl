@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cutly"
+version = "0.1.0"
+description = "CUTLY — free, local-first automatic video editor (no cloud, no API key, no watermark)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "CUTLY contributors" }]
+keywords = ["video", "editor", "ffmpeg", "local-first", "automatic-editing"]
+# Core engine is stdlib-only by design (works on 4 GB machines, headless CI, CLI).
+dependencies = []
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.5"]
+bundle-ffmpeg = ["imageio-ffmpeg"]
+dev = []
+
+[project.scripts]
+cutly = "cutly.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["cutly*"]
