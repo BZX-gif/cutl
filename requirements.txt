@@ -1,0 +1,7 @@
+# CUTLY dependencies
+# The editing engine itself is Python-stdlib-only and runs with NO pip
+# packages (CLI mode).  The desktop GUI needs PySide6:
+PySide6>=6.5
+# Optional conveniences (uncomment if wanted):
+# imageio-ffmpeg   # bundles a static FFmpeg binary so `doctor` finds one without a system install
+# psutil           # richer RAM reporting in hardware detection (falls back gracefully without it)
